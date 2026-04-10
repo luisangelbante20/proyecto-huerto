@@ -1,0 +1,13 @@
+ClienteID,Edad,Ingreso,Compra,Signo
+1,25.0,50000.0,1,Leo
+2,30.0,60000.0,0,Piscies
+3,40.0,,1,Leo
+4,35.0,70000.0,0,Libra
+5,,80000.0,1,Sagitarius
+6,50.0,55000.0,1,Scorpio
+7,60.0,65000.0,0,Aries
+8,25.0,50000.0,1,Cancer
+9,30.0,60000.0,0,Capricorn
+10,40.0,,1,Acuarius
+1,25.0,50000.0,1,Leo
+2,30.0,60000.0,0,Piscies
